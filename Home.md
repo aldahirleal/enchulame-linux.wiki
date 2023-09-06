@@ -1,5 +1,5 @@
-Lo que hice fue instalar mi linux de forma nativa ya uque lo tenia de forma virtual y estab muy limitada con las acciones que me salia.
-Despues de ello procedi hacer la instalcio  solo que al final agregue interfaces graficas aparte de gnome, selecione plasma, ocupe plasma ya que gnome me dejaba interactuar
+Lo que hice fue instalar mi Linux de forma nativa ya que lo tenía de forma virtual y estaba muy limitada con las acciones que me salía.
+Después de ello procedí hacer la instancion  solo que al final agregue interfaces graficas aparte de gnome, seleccioné plasma, ocupe plasma ya que gnome me dejaba interactuar
 ![Imagen de WhatsApp 2023-09-06 a las 12 49 10](https://github.com/aldahirleal/enchulame-linux/assets/113445704/dc173706-718e-4034-8cc5-22e961e62049)
 
 
